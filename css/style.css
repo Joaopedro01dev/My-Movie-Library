@@ -36,6 +36,7 @@ header span {
 }
 
 .add-button {
+  border: none;
   background-color: #ef233c;
   color: #ffffff;
   width: 40px;
@@ -85,7 +86,7 @@ footer {
   text-align: center;
   box-shadow: 0px 4px 3px 0px #00000040;
 
-  transition: box-shadow 0.3 ease-in-out;
+  transition: box-shadow 0.3s ease-in-out;
   animation: fadeInUp 0.8s ease-out forwards;
 }
 
