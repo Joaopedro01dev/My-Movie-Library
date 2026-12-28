@@ -4,8 +4,6 @@ A responsive interface for a personal movie review library, built with plain HTM
 
 **[Live demo](https://joaopedro01dev.github.io/My-Movie-Library/)**
 
-![Movie details page showing a poster placeholder, watched date, star rating and review](assets/images/screenshot.png)
-
 ## Pages
 
 - **Home:** a grid of movie cards with posters and star ratings
